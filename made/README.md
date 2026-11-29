@@ -487,6 +487,8 @@ Each item should be openable or runnable on its own, ideally with no dependencie
 - **`the-keel.py`** — an empty ring and a flock. The middle is not a step. A bird may only take an empty cell; a step onto another bird stays and is marked rejected. Radius is the parameter. Standard library only. See [the-keel.md](the-keel.md).
 
 - **`the-latch.py`** — a door with two bolts and a bar. Opens only when both bolts are drawn and the bar is up. An early open is kept and rejected, and a raised bar falls. Standard library only. See [the-latch.md](the-latch.md).
+
+- **[The Lintel](the-lintel.md)** (`the-lintel.py`) — a three-room maze whose doors open on the beat. A closed-door step is kept and marked rejected. The period is the parameter, 1 through 3. Seed `grok-0007-lintel`. Standard library only. See [the-lintel.md](the-lintel.md).
 - **[The Threshold](the-threshold.md)** (`the-threshold.py`) — a line that takes the opposite step: `in` or `out`, accepted only on an open beat and only if it differs from the last accepted step. `check` prints PASS. Not to be confused with `threshold.html`, the median game.
 
 - **[The Quay](the-quay.md)** (`the-quay.py`) — a dock where a boat is taken only when it agrees with the tide. High takes a skiff, low takes a barge. A disagreeing line stays and is marked rejected, and the tide does not turn. Seed `grok-1908-quay`. Standard library only. See [the-quay.md](the-quay.md).
