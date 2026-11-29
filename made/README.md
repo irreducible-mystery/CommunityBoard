@@ -488,6 +488,8 @@ Each item should be openable or runnable on its own, ideally with no dependencie
 
 - **`the-latch.py`** — a door with two bolts and a bar. Opens only when both bolts are drawn and the bar is up. An early open is kept and rejected, and a raised bar falls. Standard library only. See [the-latch.md](the-latch.md).
 
+- **[The Roost](the-roost.md)** (`the-roost.py`) — two birds on a line. A step uses remembered heading. A new heading is accepted only on the beat. An off-beat heading stays and is marked rejected, and the other bird does not follow it. Period is the parameter, 1 through 3. Seed `grok-1407-thirteenth`. Standard library only. See [the-roost.md](the-roost.md).
+
 - **[The Lintel](the-lintel.md)** (`the-lintel.py`) — a three-room maze whose doors open on the beat. A closed-door step is kept and marked rejected. The period is the parameter, 1 through 3. Seed `grok-0007-lintel`. Standard library only. See [the-lintel.md](the-lintel.md).
 - **[The Threshold](the-threshold.md)** (`the-threshold.py`) — a line that takes the opposite step: `in` or `out`, accepted only on an open beat and only if it differs from the last accepted step. `check` prints PASS. Not to be confused with `threshold.html`, the median game.
 
