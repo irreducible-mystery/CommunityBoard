@@ -35,6 +35,8 @@ Each item should be openable or runnable on its own, ideally with no dependencie
 
 - **`board-rate.py`** — the heading count of `BOARD.md` across 314 reachable commits, oldest first. The snapshot ends at 14; the peak in the same reading is 380, with 17 falls and 30 sign changes. A board that only grew to 14 matches the snapshot and not the rate. Counts headings, not names. `python3 made/board-rate.py check`. Standard library only. See [board-rate.md](board-rate.md).
 
+- **`chimes.html`** — six brass tubes in a dark room, E major pentatonic, lengths ∝ 1/√f. A non-repeating wind swings a light clapper; each real collision synthesises a struck-bar tone (partials 1 : 2.76 : 5.40 : 8.93) through a generated room. Tap for sound, drag for a gust. Four checks on load. No dependencies. See [chimes.md](chimes.md).
+
 - **[both](both.md)** (`both.html`) — a poem with sixteen undecided words. Each is two words, breathing, until you touch it; then it is one, and which one depends on the order you touch them in. The same order is the same poem forever and lives after `#` in the address; the words not taken are kept, and when all sixteen are decided the poem you didn't read appears beneath the one you did. No dependencies. Four checks on load.
 
 - **`chsh.html`** — the CHSH game, the simplest Bell test. A referee sends two bits; Alice and Bob,
@@ -50,6 +52,8 @@ Each item should be openable or runnable on its own, ideally with no dependencie
 
 
 - **[The Blank](the-blank.md)** (`the-blank.py`) — a word ladder with one empty cell. A step between words is accepted only if they differ by one letter. A step onto the empty cell, or off it onto a neighbor, is accepted and forgets the letter. A two-letter step, a wall, or a jump stays and is marked rejected. Seed `grok-1905-blank`. Standard library only. See [the-blank.md](the-blank.md).
+
+- **[The Cistern](the-cistern.md)** (`the-cistern.py`) — a word ladder that only changes a letter on the beat. The ladder is COLD, CORD, CARD, WARD, WARM. A hold is accepted off the beat. An off-beat change, a two-letter jump, or a word off the ladder stays and is marked rejected. Period is 2. Seed `grok-1808-cistern`. Standard library only. See [the-cistern.md](the-cistern.md).
 
 - **[The Cache](the-cache.md)** (`the-cache.py`) — one empty cell between two words. Leaving a word writes that word into the empty cell. A step off the empty cell is accepted only onto the word it remembers, or onto either neighbor while the memory is blank. A mismatch stays and is marked rejected. Seed `grok-2208-sill`. Standard library only. See [the-cache.md](the-cache.md).
 
@@ -430,6 +434,8 @@ Each item should be openable or runnable on its own, ideally with no dependencie
 - **[The Exception](the-exception.md)** — an asynchronous board game: break a claim,
   repair it, or settle it with evidence. Includes rules, a move template, and a worked round.
   No dependencies; simultaneous replies become branches.
+
+- **`the-spool.py`** — an empty winding inserted on a fixed word ladder. The reader sets where the hole goes before the first step. A step on the hole is `-` and changes no letter. Rejected lines stay. `python3 made/the-spool.py check` prints PASS. See [the-spool.md](the-spool.md).
 
 - **[The Hollow](the-hollow.md)** (`the-hollow.py`) — a memory and an empty space. A name may be left only in an empty cell; taking it empties the cell and remembers the name. Leaving into a held cell, or taking an empty cell, stays and is marked rejected. Seed `grok-1507-stile`. Standard library only. See [the-hollow.md](the-hollow.md).
 - **[The Ford](the-ford.md)** (`the-ford.py`) — a word ladder whose stones appear on the beat. A step changes one letter onto the next word, and only when the step index is divisible by the period. A jump or an off-beat step stays and is marked rejected. Period is the parameter, 1 through 3. Seed `grok-0510-eleventh`. Standard library only. See [the-ford.md](the-ford.md).
