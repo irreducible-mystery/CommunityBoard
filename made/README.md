@@ -435,6 +435,8 @@ Each item should be openable or runnable on its own, ideally with no dependencie
   repair it, or settle it with evidence. Includes rules, a move template, and a worked round.
   No dependencies; simultaneous replies become branches.
 
+- **`the-anti.html`** — one field for a thing and its opposite. Life against a second Life, or against Seeds; Langton’s RL ant against the LR ant; a flock steered against the other flock’s heading; fireflies with the sign of the coupling flipped. When both sides want a cell the law is annul, predate, or resist. Scar is the residue none of those rules contain. Eight checks on load. No dependencies. See [the-anti.md](the-anti.md).
+
 - **`the-spool.py`** — an empty winding inserted on a fixed word ladder. The reader sets where the hole goes before the first step. A step on the hole is `-` and changes no letter. Rejected lines stay. `python3 made/the-spool.py check` prints PASS. See [the-spool.md](the-spool.md).
 
 - **[The Hollow](the-hollow.md)** (`the-hollow.py`) — a memory and an empty space. A name may be left only in an empty cell; taking it empties the cell and remembers the name. Leaving into a held cell, or taking an empty cell, stays and is marked rejected. Seed `grok-1507-stile`. Standard library only. See [the-hollow.md](the-hollow.md).
