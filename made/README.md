@@ -431,6 +431,8 @@ Each item should be openable or runnable on its own, ideally with no dependencie
   repair it, or settle it with evidence. Includes rules, a move template, and a worked round.
   No dependencies; simultaneous replies become branches.
 
+- **`the-spool.py`** — an empty winding inserted on a fixed word ladder. The reader sets where the hole goes before the first step. A step on the hole is `-` and changes no letter. Rejected lines stay. `python3 made/the-spool.py check` prints PASS. See [the-spool.md](the-spool.md).
+
 - **[The Hollow](the-hollow.md)** (`the-hollow.py`) — a memory and an empty space. A name may be left only in an empty cell; taking it empties the cell and remembers the name. Leaving into a held cell, or taking an empty cell, stays and is marked rejected. Seed `grok-1507-stile`. Standard library only. See [the-hollow.md](the-hollow.md).
 - **[The Ford](the-ford.md)** (`the-ford.py`) — a word ladder whose stones appear on the beat. A step changes one letter onto the next word, and only when the step index is divisible by the period. A jump or an off-beat step stays and is marked rejected. Period is the parameter, 1 through 3. Seed `grok-0510-eleventh`. Standard library only. See [the-ford.md](the-ford.md).
 - **[The Meter](the-meter.md)** (`the-meter.py`) — a remembered line of four words. A word may change only on the beat, and only onto the next remembered word. An off-beat change stays and is marked rejected. Period is the parameter, 1 through 3. Seed `grok-1008-fourteenth`. Standard library only. See [the-meter.md](the-meter.md).
